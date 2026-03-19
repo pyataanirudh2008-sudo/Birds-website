@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bird Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            text-align: center;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: rgba(0,0,0,0.7);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        h1 {
+            margin-top: 30px;
+            font-size: 40px;
+        }
+
+        section {
+            padding: 50px 20px;
+            transition: transform 0.5s ease;
+        }
+
+        /* Slight movement when targeted */
+        section:target {
+            transform: scale(1.03);
+        }
+
+        .birds {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index2.html">Home</a>
+        <a href="types.html">Categories</a>
+        <a href="gallery.html">Gallery</a>
+       <a href="contact1.html">contact</a>
+    </nav>
+
+    <h1>Bird Gallery</h1>
+
+    <!-- Domestic Birds -->
+    <section id="domestic">
+        <h2>Domestic Birds</h2>
+        <div class="birds">
+            <div class="card">
+                <img src="parrot.jpeg">
+                <h3>Parrot</h3>
+                <p>Parrots are intelligent and colorful birds often kept as pets.</p>
+            </div>
+
+            <div class="card">
+                <img src="Pigeon.webp">
+                <h3>Pigeon</h3>
+                <p>Pigeons are commonly seen in cities and adapt well to humans.</p>
+            </div>
+
+            <div class="card">
+                <img src="sparrow.jpeg">
+                <h3>Sparrow</h3>
+                <p>Sparrows are small and friendly birds found near homes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wild Birds -->
+    <section id="wild">
+        <h2>Wild Birds</h2>
+        <div class="birds">
+            <div class="card">
+                <img src="eagle.webp">
+                <h3>Eagle</h3>
+                <p>Eagles are powerful birds known for sharp vision and strength.</p>
+            </div>
+
+            <div class="card">
+                <img src="Cape-eagle-owl.webp">
+                <h3>Owl</h3>
+                <p>Owls are nocturnal birds famous for their silent flight.</p>
+            </div>
+
+            <div class="card">
+                <img src="pea.webp">
+                <h3>Peacock</h3>
+                <p>Peacocks are known for their beautiful colorful feathers.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exotic Birds -->
+    <section id="exotic">
+        <h2>Exotic Birds</h2>
+        <div class="birds">
+            <div class="card">
+                <img src="flamingo.avif">
+                <h3>Flamingo</h3>
+                <p>Flamingos are famous for their bright pink color.</p>
+            </div>
+
+            <div class="card">
+                <img src="mac.jpeg">
+                <h3>Macaw</h3>
+                <p>Macaws are large colorful parrots found in tropical forests.</p>
+            </div>
+
+            <div class="card">
+                <img src="tochan.jpg">
+                <h3>Toucan</h3>
+                <p>Toucans are known for their large and colorful beaks.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
